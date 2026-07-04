@@ -1,7 +1,12 @@
- Ebzeal's Business Idea Generator
+ Business Idea Generator
  AI-powered business idea generation
  A Saas for business ideas
- 
+
+ FastAPI
+ NextJS
+ Clerk Auth
+ Tailwind CSS
+
 ## Getting Started
 
 First, run the development server:
