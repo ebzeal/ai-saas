@@ -6,6 +6,10 @@
  NextJS
  Clerk Auth
  Tailwind CSS
+ Vercel
+
+ View App on
+ https://ai-consultant-virid.vercel.app
 
 ## Getting Started
 
