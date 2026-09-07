@@ -40,7 +40,10 @@ def consultation_summary(
     creds: HTTPAuthorizationCredentials = Depends(clerk_guard),
 ):
     user_id = creds.decoded["sub"]  # Available for tracking/auditing
-    client = OpenAI()
+    client = OpenAI(
+        api_key=os.getenv("DEEPSEEK_API_KEY"),
+        base_url="https://api.deepseek.com",
+    )
 
     user_prompt = user_prompt_for(visit)
 
@@ -50,7 +53,7 @@ def consultation_summary(
     ]
 
     stream = client.chat.completions.create(
-        model="gpt-5-nano",
+        model="deepseek-chat",
         messages=prompt,
         stream=True,
     )
